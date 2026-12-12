@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartographer's Ember — a maze you map as you walk</title>
+<meta name="description" content="Chart a sunken vault maze, gather 3 Survey Seals to unlock the EXIT gate, dodge patrol wisps, and beat your timer. Your map fills in as you explore.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-flame" aria-hidden="true">🔥</span>
+      <div>
+        <h1>Cartographer's Ember</h1>
+        <p>Chart the sunken vault · 3 seals unlock the EXIT · wisps steal time</p>
+      </div>
+    </div>
+    <nav class="toolbar" aria-label="Game controls">
+      <button id="btn-start" type="button">▶ Start / Next</button>
+      <button id="btn-flare" type="button">🔥 Flare (F)</button>
+      <button id="btn-chalk" type="button">✕ Chalk (C)</button>
+      <button id="btn-restart" type="button">↻ Restart (R)</button>
+    </nav>
+  </header>
+  <canvas id="game-canvas" width="1280" height="800" aria-label="Maze game: explore the vault, collect 3 Survey Seals, reach the EXIT gate"></canvas>
+  <footer class="howto">
+    <span><strong>Move</strong> WASD / arrows / click a corridor</span>
+    <span><strong>Map</strong> fills in as you walk — fog lifts where you explore</span>
+    <span><strong>Seals ✦</strong> 3 unlock the green EXIT gate</span>
+    <span><strong>Flare F</strong> lights + charts a wide radius</span>
+    <span><strong>Chalk</strong> C or right-click marks dead ends ✕</span>
+    <span><strong>Sprint</strong> hold Shift (stamina)</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

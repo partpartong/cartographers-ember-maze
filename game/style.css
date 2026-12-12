@@ -1,0 +1,136 @@
+/* Cartographer's Ember page shell: deep-water backdrop, ember accents. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 520px at 18% -10%, rgba(255, 155, 61, 0.16), transparent 60%),
+    radial-gradient(900px 600px at 95% 110%, rgba(29, 95, 110, 0.35), transparent 60%),
+    #04121e;
+  color: #eaf6f4;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.shell {
+  width: min(1280px, 100vw);
+  height: 100vh;
+  margin: 0 auto;
+  padding: 6px 0 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.topbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 18px 6px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-flame {
+  font-size: 34px;
+  filter: drop-shadow(0 0 10px rgba(255, 155, 61, 0.8));
+}
+
+.brand h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  letter-spacing: 0.4px;
+  color: #ffd34d;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #9fc3c6;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toolbar button {
+  appearance: none;
+  border: 1px solid rgba(255, 211, 77, 0.55);
+  background: rgba(6, 24, 36, 0.92);
+  color: #eaf6f4;
+  font: 600 14px system-ui, sans-serif;
+  padding: 9px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.toolbar button:hover {
+  background: rgba(29, 95, 110, 0.85);
+  border-color: #ffd34d;
+  transform: translateY(-1px);
+}
+
+.toolbar button:active {
+  transform: translateY(0);
+}
+
+#btn-start {
+  background: #ff9b3d;
+  border-color: #ff9b3d;
+  color: #2b1503;
+}
+
+#btn-start:hover {
+  background: #ffb15e;
+}
+
+#game-canvas {
+  display: block;
+  /* Fit the whole 1280x800 stage plus header/footer inside one viewport. */
+  width: min(1280px, 100vw, calc((100vh - 122px) * 1.6));
+  height: auto;
+  flex: none;
+  border-radius: 16px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(159, 195, 198, 0.22);
+  background: #071826;
+  touch-action: manipulation;
+}
+
+.howto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding: 7px 18px 0;
+  font-size: 13px;
+  color: #9fc3c6;
+}
+
+.howto strong {
+  color: #ffd34d;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .brand h1 {
+    font-size: 21px;
+  }
+  .brand p {
+    display: none;
+  }
+  .howto {
+    font-size: 12px;
+  }
+}
