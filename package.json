@@ -1,0 +1,1 @@
+{"description":"Cartographer's Ember — chart a sunken vault maze, gather 3 Survey Seals, unlock the EXIT gate, beat your timer.","license":"MIT","name":"cartographers-ember-maze","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"python3 -m http.server 8000 --directory game"},"type":"module","version":"1.0.0"}
